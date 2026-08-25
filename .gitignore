@@ -1,0 +1,5 @@
+raw_weather_data.json
+raw_countries_data.json
+clean_weather_data.csv
+weather.db
+__pycache__/
